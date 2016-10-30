@@ -1,0 +1,1 @@
+Въезжание в alexeyev/nm, Keras API, recurrent neural networks
